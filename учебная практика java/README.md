@@ -1,4 +1,4 @@
-# Service Monitor (Готово для сдачи)
+# Service Monitor 
 
 ## Запуск
 1. Java 17, Maven, PostgreSQL
